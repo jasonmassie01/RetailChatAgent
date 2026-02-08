@@ -1,0 +1,5 @@
+Listing all ai.rank signatures...
+rank(prompt text, model_id character varying DEFAULT NULL::character varying)
+rank(model_id character varying, search_string text, documents text[], top_n integer DEFAULT NULL::integer)
+rank(prompts text[], batch_size integer DEFAULT NULL::integer, model_id character varying DEFAULT NULL::character varying)
+rank(prompt text, input_cursor refcursor, batch_size integer DEFAULT NULL::integer, model_id character varying DEFAULT NULL::character varying)

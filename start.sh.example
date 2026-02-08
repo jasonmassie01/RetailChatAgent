@@ -1,0 +1,5 @@
+#!/bin/bash
+# Example start script
+# Set your DB_PASSWORD environment variable or uncomment and set below
+# export DB_PASSWORD='your_password_here'
+python3 -m streamlit run app.py --server.port 8501 --server.address 0.0.0.0

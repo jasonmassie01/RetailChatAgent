@@ -1,0 +1,5 @@
+streamlit
+google-cloud-alloydb-connector[pg8000]
+pg8000
+google-cloud-aiplatform
+pandas

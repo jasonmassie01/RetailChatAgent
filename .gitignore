@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+start.sh
+token.txt
+ngrok
+ngrok.log
+*.zip
+*.tgz
+debug_output.txt
+test_*_output.txt
+temp_stylesearch_repo/
