@@ -11,3 +11,5 @@ ngrok.log
 debug_output.txt
 test_*_output.txt
 temp_stylesearch_repo/
+products_backup.csv
+inventory_items_backup.csv
